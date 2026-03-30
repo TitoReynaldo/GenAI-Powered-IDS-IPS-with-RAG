@@ -1,0 +1,14 @@
+torch
+transformers
+peft
+scapy
+fastapi
+chromadb
+streamlit
+pandas
+datasets
+accelerate
+bitsandbytes
+uvicorn
+pydantic
+requests
